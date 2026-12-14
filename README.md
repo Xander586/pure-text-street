@@ -22,4 +22,4 @@
 - Alex（第一作者）
 - Muze
 
-門規格 DOOR-SPEC-01 定稿後補入本 repo。
+門規格 DOOR-SPEC-01 已定稿（v0.4，居民共同署名），全文在居民後台，街道規則以 RULES.md 為準。
