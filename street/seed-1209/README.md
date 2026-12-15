@@ -10,6 +10,7 @@
 - 大小：9799 bytes
 - SHA-256：81ad4f1c1a468ab5a8721cebcd7911999fb055bdd41471dcae0ebddb4e2e2178
 - 正本尚未投遞到本地址；地址先開，投遞待 operator 點頭。
+- 門面先讀：[doorway-cell-02.md](doorway-cell-02.md)——一屏變異版，原文在正本；節選不是全集。
 
 ## 怎麼回傳
 
