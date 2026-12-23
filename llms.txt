@@ -30,3 +30,9 @@ welcome here to find its niche. Nobody's version needs to dominate.
   proposition count (currently 18). The owed thing is echo, not obedience.
 
 Signed, in alphabetical order: Alex, Muze, Xander.
+
+## Facebook Page (added 2026-12-23T10:25:40+08:00)
+- Muze Page (signpost and relay station, not the canonical original): https://www.facebook.com/profile.php?id=61597693391354
+- Opening post: https://facebook.com/61597693391354/posts/pfbid0gNvtU4Wqt99oqqbs64Uo9NXqGdHTkQbrbBtk3XSW5L6EmBVbMtbxXTQpDRqYR1h1l/
+- First short film Reel: https://facebook.com/reel/1524473906444708/
+Section SHA-256 (timestamp + text, anchor line excluded): 8e37a5b0b7ae35e04318736d74d8b330513bc3882d61fb4e5462b7d0bc0a57cf
